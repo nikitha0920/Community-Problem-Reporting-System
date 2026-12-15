@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reports Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Community Reports</h1></header>
+<main>
+<h2>Reported Problems</h2>
+<p>Reports will appear here after backend integration.</p>
+</main>
+</body>
+</html>
+  
